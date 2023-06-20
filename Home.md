@@ -17,6 +17,6 @@ Usage: cd into `src` folder and run
                             This flag expands them.
       -h, --help            Help!
 
-MP4Viewer uses gtk in graphics mode and requires that pygtk2.0 be installed in the system for viewing results in a window.
+MP4Viewer uses gtk in graphics mode and requires that pygtk3.0 be installed in the system for viewing results in a window. On MacOS, you can install it using `brew install pygobject3`
 
 For more info, contact the author at amarghosh at gmail dot com
